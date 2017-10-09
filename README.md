@@ -15,7 +15,7 @@ Ported mod to mods directory (Dirtyredz)
 
 
 ## Installation
-
+___
 Step 1:
 Copy and paste the contents of the zip file into your avorion directory
 There should now be a mods/ directory next to the data/ directory
@@ -33,10 +33,12 @@ Open the file and place this line at the very bottom of the file
 Thats it your done. start up your game or server and enjoy being able to build your own empire with every station available to you.
 
 ## Github
+___
 This project is on a public repo here:
 https://github.com/dirtyredz/DockBuilder
 
 I encourage anyone wanting to further advance thise project to please submit a pull request. Thxs.
 
 ## Notes
+___
 Again I want to make it explicitly clear that this is not my own work, but a culmanation of work from many modders.
